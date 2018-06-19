@@ -1,0 +1,1 @@
+The following pages detail how to write a JavaScript plugin using XEcmaScript
