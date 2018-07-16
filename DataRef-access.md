@@ -8,8 +8,6 @@ A DataRef is stored within the Data type:
 
 # Example
 
-`var enableClouds = new XData.Data("sim/operation/override/override_clouds");`
-
-`enableClouds.set(0);`
-
-`var test = enableClouds.get()`
+     var enableClouds = new XData.Data("sim/operation/override/override_clouds");
+     enableClouds.set(0);
+     var test = enableClouds.get();
