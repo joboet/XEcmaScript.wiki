@@ -18,10 +18,10 @@ The function has to return a number stating when it wants to be called again:
 
 # Example
 
-     function callback(elapsedSinceLastCall, elapsedSinceLastFlightloop, counter) {
-
-     do your stuff here
-
-     }
-
-     var processor = new XProcessing.Processor(callback);
+    function callback(elapsedSinceLastCall, elapsedSinceLastFlightloop, counter) {
+    
+    do your stuff here
+    
+    }
+    
+    var processor = new XProcessing.Processor(callback);
